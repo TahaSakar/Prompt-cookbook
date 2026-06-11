@@ -1,0 +1,11 @@
+3) Coding prompt (for programming)
+“You are my friendly Python teacher. Show me a very small Python program that adds two numbers. Explain each line like I am 10 years old.”
+
+What this does:
+You are telling the AI:
+
+Its role (friendly Python teacher)
+
+The task (small program that adds two numbers)
+
+Extra rule (explain each line simply)
